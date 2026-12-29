@@ -4,7 +4,7 @@ MSc student in Computational Social Science at Linköping University, Sweden.
 
 I studied Economic Statistics at Southwestern University of Finance and Economics, specialising in Financial Statistics and Risk Management. I am interested in developing statistical methods that measure complex socioeconomic conditions more reliably across different research questions.
 
-[Explore the interactive portfolio](https://tonyhe541-sketch.github.io/tonyhe541-sketch/)
+[Explore the interactive portfolio](https://xinlinhe-stats.github.io/XinlinHe-Stats/)
 
 ## Statistical measurement
 
@@ -16,7 +16,7 @@ If several questions depend on the same forgotten expense, how much does averagi
 
 ## Empirical studies
 
-- [Swedish election survey](https://tonyhe541-sketch.github.io/tonyhe541-sketch/#studies) · How does the minimum number of answered questions affect the stability of political profiles?
-- [Musical taste](https://tonyhe541-sketch.github.io/tonyhe541-sketch/#studies) · How confident are Gaussian mixture assignments as the number of components changes?
+- [Swedish election survey](https://xinlinhe-stats.github.io/XinlinHe-Stats/#studies) · How does the minimum number of answered questions affect the stability of political profiles?
+- [Musical taste](https://xinlinhe-stats.github.io/XinlinHe-Stats/#studies) · How confident are Gaussian mixture assignments as the number of components changes?
 
 The two course reanalyses show aggregate findings only. The simulation uses synthetic data. AI assistance supported the reanalysis, simulation and presentation.
